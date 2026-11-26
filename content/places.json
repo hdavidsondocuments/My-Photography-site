@@ -15,6 +15,42 @@
       "name": "Montreal, Canada",
       "lat": 45.50884,
       "lng": -73.58781
+    },
+    {
+      "name": "München, Germany ",
+      "note": "Oktoberfest Babyyy",
+      "lat": 48.13743,
+      "lng": 11.57549
+    },
+    {
+      "name": "Prague, Czech Republic",
+      "lat": 50.0875,
+      "lng": 14.4214
+    },
+    {
+      "name": "Interlaken, Switzerland ",
+      "lat": 46.6833,
+      "lng": 7.85
+    },
+    {
+      "name": "Lucerne, Switzerland ",
+      "lat": 47.0505,
+      "lng": 8.30635
+    },
+    {
+      "name": "St.Anton am Arlberg, Austria ",
+      "lat": 47.1275,
+      "lng": 10.26372
+    },
+    {
+      "name": "Grindelwald, Switzerland ",
+      "lat": 46.624244,
+      "lng": 8.040674
+    },
+    {
+      "name": "Mürren, Switzerland ",
+      "lat": 46.559152,
+      "lng": 7.893699
     }
   ]
 }
